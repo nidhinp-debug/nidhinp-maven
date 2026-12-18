@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Fri Dec 18 16:30:44 UTC 2026
+3316f931ec98712bb2df0e5ecfa98cf92b314664@default-central-https\://localhost\:8081/artifactory/maven-repo-libs-release/.lastUpdated=1797611444559
+@default-maven-default-http-blocker-http\://0.0.0.0/.lastUpdated=1797610692974
+b27d7fe91a4345ce27817bc92a18e3b8aa7e56e6@default-snapshots-https\://localhost\:8081/artifactory/maven-repo-libs-snapshot/.lastUpdated=1797611444571
+http\://0.0.0.0/.error=Could not transfer artifact org.apache.maven.plugins\:maven-assembly-plugin\:pom\:3.7.1 from/to maven-default-http-blocker (http\://0.0.0.0/)\: Blocked mirror for repositories\: [central (http\://support-team-nidhinp-test.jfrog.farm\:80/artifactory/maven-repo-libs-release, default, releases), snapshots (http\://support-team-nidhinp-test.jfrog.farm\:80/artifactory/maven-repo-libs-snapshot, default, releases+snapshots)]
+https\://localhost\:8081/artifactory/maven-repo-libs-release/.error=Could not transfer artifact org.apache.maven.plugins\:maven-assembly-plugin\:pom\:3.7.1 from/to central (https\://localhost\:8081/artifactory/maven-repo-libs-release)\: transfer failed for https\://localhost\:8081/artifactory/maven-repo-libs-release/org/apache/maven/plugins/maven-assembly-plugin/3.7.1/maven-assembly-plugin-3.7.1.pom
+https\://localhost\:8081/artifactory/maven-repo-libs-snapshot/.error=Could not transfer artifact org.apache.maven.plugins\:maven-assembly-plugin\:pom\:3.7.1 from/to snapshots (https\://localhost\:8081/artifactory/maven-repo-libs-snapshot)\: transfer failed for https\://localhost\:8081/artifactory/maven-repo-libs-snapshot/org/apache/maven/plugins/maven-assembly-plugin/3.7.1/maven-assembly-plugin-3.7.1.pom
